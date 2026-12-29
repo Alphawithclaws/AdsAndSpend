@@ -1,0 +1,20 @@
+:root{--bg:#eeeeea;--ink:#16161a;--gold:#b08d4a;--mut:#6b6a62}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,sans-serif}
+header{display:flex;align-items:center;gap:16px;padding:14px 28px;background:#fff;border-bottom:1px solid #ddd;position:sticky;top:0;z-index:5}
+.logo{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,#b5533c,#b08d4a);color:#fff;font-weight:700;display:grid;place-items:center}
+header small{display:block;color:var(--mut);font-size:13px}.stamp{margin-left:auto;color:var(--mut);font-size:13px}
+button,select{font:inherit;border:1px solid #ddd;background:#fff;border-radius:12px;padding:8px 16px;cursor:pointer}
+main{max-width:1100px;margin:0 auto;padding:28px 24px 60px}
+.eyebrow{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.12em;color:var(--mut);margin:24px 0 8px}
+h1{font-size:36px;margin:0 0 20px}h2{margin:0 0 12px}
+.tabs{display:flex;gap:12px;margin-bottom:20px}.tabs button{font:700 15px 'JetBrains Mono',monospace;padding:12px 24px;border-radius:999px}
+.tabs .on{background:var(--gold);color:#fff;border-color:var(--gold)}
+.card{background:#fff;border-radius:20px;padding:28px;box-shadow:0 2px 10px #0001}
+.row{display:flex;gap:16px;justify-content:space-between;align-items:flex-start}.row p{color:var(--mut);margin:0 0 16px;max-width:760px}
+.cv{height:420px}#err{color:#b5533c;font-size:14px;margin-top:8px}
+.note{border-left:4px solid var(--gold);background:#e9e5dd;padding:18px 24px;margin:24px 0;border-radius:4px}
+#cards{display:grid;gap:14px}.bc{background:#fff;border-radius:20px;padding:20px 28px;box-shadow:0 2px 10px #0001}
+.bc .top{display:flex;justify-content:space-between;margin-bottom:6px}
+.pill{font:700 15px 'JetBrains Mono',monospace;padding:4px 14px;border-radius:999px}.top span:last-child{font:14px 'JetBrains Mono',monospace;color:var(--mut)}
+.meth{margin-top:28px}.meth li{margin-bottom:8px}.fine{font-style:italic;color:var(--mut);border-top:1px solid #ddd;padding-top:14px}
+@media(max-width:640px){.row{flex-direction:column}.cv{height:320px}}

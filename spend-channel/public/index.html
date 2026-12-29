@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spend & Channel</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head><body>
+<header><div class="logo">CI</div><div><b>Customer Intelligence</b><small>Competitor ad activity · Google Ads Transparency Center</small></div>
+<span id="stamp" class="stamp">Loading…</span><button id="refresh">Refresh now</button></header>
+<main><div class="eyebrow">SPEND & CHANNEL</div><h1>Where the Money’s Going</h1>
+<div class="tabs"><button class="on" data-t="spend">Monthly Spend</button><button data-t="channel">Channel Breakdown</button></div>
+<section class="card"><div class="row"><p id="desc"></p><select id="metric"></select></div>
+<div class="cv"><canvas id="chart"></canvas></div><div id="err"></div></section>
+<div class="note" id="note"></div>
+<div class="eyebrow">WHAT’S RUNNING NOW</div><div id="cards"></div>
+<section class="card meth"><div class="eyebrow">METHODOLOGY</div><h2>How this data is gathered</h2><ol>
+<li>Every creative each competitor runs on Google is read from the Ads Transparency Center (India), with its format and first/last shown dates.</li>
+<li>Ad activity = average number of creatives live per day in a month. Index: 100 = busiest brand-month.</li>
+<li>Channel from format: text → Search, image → Display, video → YouTube.</li>
+<li>Paid-search cost (if SEMRUSH_KEY set) is Semrush’s monthly estimate in USD, not reported spend.</li></ol>
+<p class="fine">Google does not publish ₹ spend or impressions for commercial ads in India. Nothing on this page is invented.</p></section></main>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script><script src="app.js"></script></body></html>
